@@ -8,13 +8,13 @@ ignoredBuiltDependencies:
 overrides:
   postcss: ^8.5.5
   source-map-js: ^1.2.2
-  "minimatch@3>brace-expansion": ^1.1.21
-  "minimatch@10": ^11.0.8
-  "minimatch@11": ^11.0.8
+  "minimatch@3>brace-expansion": ^1.1.22
+  "minimatch@10": ^11.0.25
+  "minimatch@11": ^11.0.25
   "minimatch@11>brace-expansion": ^5.0.12
   zod: ^4.6.6
-  "gray-matter>js-yaml": 3.15.2
-  "@eslint/eslintrc>js-yaml": ^4.3.2
+  "gray-matter>js-yaml": 3.15.3
+  "@eslint/eslintrc>js-yaml": ^4.3.3
   "@babel/core": 7.29.7
   sharp: ^0.35.5
 auditConfig:
